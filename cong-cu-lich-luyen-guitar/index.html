@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ lịch luyện guitar — Xếp buổi tập theo số phút của bạn</title>
+<meta name="description" content="Nhập số phút mỗi buổi, số buổi mỗi tuần và mục tiêu: công cụ chia buổi tập guitar thành các khối và tính mốc 40 buổi của lộ trình 8 tuần.">
+<link rel="canonical" href="https://jazzed.click/cong-cu-lich-luyen-guitar/">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<div class="site"><a href="/">Tự học guitar cho người mới</a></div>
+<nav><ul>
+<li><a href="/">Trang chủ</a></li>
+<li><a href="/lo-trinh-tu-hoc/">Lộ trình tự học</a></li>
+<li><a href="/hop-am-co-ban/">Hợp âm cơ bản</a></li>
+<li><a href="/chon-dan-dung-cu/">Chọn đàn &amp; dụng cụ</a></li>
+<li><a href="/cham-soc-dan/">Chăm sóc đàn</a></li>
+<li><a href="/cong-cu/">Công cụ</a></li>
+<li><a href="/gioi-thieu/">Giới thiệu</a></li>
+<li><a href="/lien-he/">Liên hệ</a></li>
+</ul></nav>
+</header>
+<main>
+<p class="breadcrumb"><a href="/">Trang chủ</a> / <a href="/cong-cu/">Công cụ</a> / Lịch luyện guitar</p>
+<h1>Công cụ lịch luyện guitar theo số phút của bạn</h1>
+<p>Người mới thường bỏ cuộc không phải vì thiếu quyết tâm, mà vì mỗi lần cầm đàn lại phải tự hỏi hôm nay tập gì. Công cụ này trả lời câu hỏi đó theo đúng thời gian bạn có: nhập số phút mỗi buổi, số buổi mỗi tuần và mục tiêu gần nhất, công cụ chia buổi tập thành các khối, xếp việc cho từng buổi trong tuần và tính mốc khoảng 40 buổi của <a href="/lo-trinh-8-tuan-tu-hoc-guitar-tu-con-so-0/">lộ trình 8 tuần tự học guitar từ con số 0</a> sẽ rơi vào tuần thứ mấy với lịch của bạn.</p>
+<h2>Cách công cụ chia buổi tập</h2>
+<p>Buổi tập được chia theo tỉ lệ của bài <a href="/luyen-ngon-va-nhip-15-phut-moi-ngay/">Luyện ngón và nhịp 15 phút mỗi ngày</a>: khởi động tay khoảng 2 phút trong buổi 15 phút, luyện ngón khoảng 5 phút, phần còn lại cho đổi hợp âm theo nhịp và khối vui ở cuối. Khi bạn tăng số phút, các khối dài ra theo cùng tỉ lệ, riêng khởi động được giữ tối đa 5 phút vì tay chỉ cần ấm lên chứ không cần khởi động dài. Mục tiêu bạn chọn quyết định việc chính của khối đổi hợp âm: mới bắt đầu thì bấm sạch từng hợp âm, đệm hát thì quạt theo metronome, hợp âm chặn thì dành một phần buổi cho F và Bm, nhạc lý thì xen kẽ đọc nốt và đếm nhịp.</p>
+<div class="tool-box">
+<p><label>Số phút mỗi buổi
+<select id="phut"><option>10</option><option selected>15</option><option>20</option><option>30</option><option>45</option></select></label></p>
+<p><label>Số buổi mỗi tuần
+<select id="buoi"><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option></select></label></p>
+<p><label>Mục tiêu gần nhất
+<select id="muctieu">
+<option value="batdau" selected>Mới bắt đầu: bấm sạch hợp âm đầu tiên</option>
+<option value="demhat">Đệm hát: quạt đều, đổi hợp âm không dừng</option>
+<option value="hopamchan">Hợp âm chặn F và Bm</option>
+<option value="nhacly">Nhạc lý: nốt trên cần, đếm nhịp, đọc tab</option>
+</select></label></p>
+<p><button type="button" id="tao-lich">Tạo lịch luyện của tôi</button></p>
+<div id="ket-qua" aria-live="polite"></div>
+</div>
+<h2>Ví dụ tính sẵn: 15 phút, 5 buổi mỗi tuần, mới bắt đầu</h2>
+<table>
+<thead><tr><th>Khối trong buổi</th><th>Số phút</th><th>Việc làm</th></tr></thead>
+<tbody>
+<tr><td>Khởi động tay</td><td>2</td><td>Gảy dây buông, mẫu ngón 1-2-3-4 ở ngăn cao</td></tr>
+<tr><td>Luyện ngón</td><td>5</td><td>Một mẫu ngón duy nhất, chậm và đều</td></tr>
+<tr><td>Việc chính</td><td>6</td><td>Bấm sạch Em, Am, C, G; gảy từng dây kiểm tra</td></tr>
+<tr><td>Khối vui</td><td>2</td><td>Chơi đoạn nhạc mình thích</td></tr>
+</tbody>
+</table>
+<p>Lịch này là 75 phút mỗi tuần, đủ khoảng 40 buổi sau 8 tuần. Nếu bạn chỉ tập được 3 buổi mỗi tuần, cùng buổi 15 phút đó cần hơn 13 tuần mới đủ 40 buổi; các cửa kiểm tra không đổi chỗ, chỉ có lịch dài ra. Ngược lại, tăng buổi tập lên 30 phút mà chỉ tập 2 buổi mỗi tuần thường kém hiệu quả hơn tập ngắn mà đều, vì ngón tay học từ việc lặp lại và nghỉ ngơi giữa các buổi.</p>
+<h2>Dùng lịch này thế nào cho đúng</h2>
+<p>Giữ nguyên một lịch ít nhất 2 tuần rồi mới đổi, để số liệu trong <a href="/nhat-ky-tap-2-tuan/">mẫu nhật ký tập 2 tuần</a> so sánh được với nhau. Mỗi buổi ghi lại số phút tập thật và số lần chuyển hợp âm sạch trong 1 phút. Khi một cửa kiểm tra chưa qua, ở lại việc của cửa đó thêm vài buổi dù lịch đã sang tuần mới; công cụ xếp thời gian, còn tiến độ thật do tiếng đàn của bạn quyết định. Đau nhẹ đầu ngón trong những tuần đầu là chuyện hay gặp, nhưng đau nhói ở cổ tay, tê hoặc sưng thì dừng buổi tập và kiểm tra lại tư thế cầm đàn.</p>
+<h2>Câu hỏi thường gặp</h2>
+<p><strong>Tập 10 phút mỗi buổi có ít quá không?</strong> Mười phút đều đặn vẫn tốt hơn không tập, và công cụ vẫn chia đủ các khối ở mức tối thiểu. Khi thói quen đã vững, tăng lên 15 phút là bước tiếp theo tự nhiên.</p>
+<p><strong>Ngày nghỉ có cần bù buổi không?</strong> Không cần tập gấp đôi buổi sau. Ghi "nghỉ" vào nhật ký và tiếp tục lịch như cũ; mốc 40 buổi chỉ lùi lại vài ngày.</p>
+<p><strong>Đã qua 8 tuần thì dùng công cụ tiếp thế nào?</strong> Chọn mục tiêu đệm hát hoặc hợp âm chặn, hai hướng chính của <a href="/lo-trinh-3-thang-tiep-theo-sau-8-tuan/">lộ trình 3 tháng tiếp theo sau 8 tuần</a>, và giữ nguyên cách ghi nhật ký.</p>
+<script>
+(function(){
+var ViecChinh={
+batdau:["Bấm sạch Em và Am, gảy từng dây kiểm tra","Bấm sạch C và G, gảy từng dây kiểm tra","Đổi Em–Am, đếm số lần chuyển sạch trong 1 phút","Đổi C–G, đếm số lần chuyển sạch trong 1 phút","Ghép vòng Em–Am–C–G chậm, không dừng tay","Ôn hợp âm còn tịt nhất trong tuần","Chơi trọn một đoạn ngắn bằng bốn hợp âm đầu"],
+demhat:["Quạt bốn lần xuống theo metronome 60 nhịp/phút","Mẫu quạt thêm quạt lên, tay luôn vung đều","Đổi hợp âm trong vòng đệm, không dừng quá một phách","Đệm một đoạn điệp khúc quen thuộc, tốc độ chậm","Tăng metronome thêm 4 nhịp nếu giữ đều trọn đoạn","Ghi âm một lượt đệm, nghe lại chỗ lệch nhịp","Đệm trọn một bài ngắn từ đầu tới cuối"],
+hopamchan:["F bốn dây, kiểm tra từng dây vang sạch","F chặn đầy đủ, kiểm tra dây trầm nhất và mỏng nhất","Đổi C sang F trong vòng hợp âm, chậm","Bm chặn, kiểm tra từng dây như với F","Đổi Em sang Bm, đếm số lần chuyển sạch trong 1 phút","Fmaj7 thay thế trong bài hát, đệm trọn đoạn","Ôn hợp âm chặn còn tịt nhiều dây nhất"],
+nhacly:["Tên nốt ngăn 0 đến 5 của dây 6 và dây 5","Tên nốt ngăn 0 đến 5 của dây 4 và dây 3","Tên nốt ngăn 0 đến 5 của dây 2 và dây 1","Đếm nhịp 4/4, vỗ tay đúng phách mạnh","Thang Đô trưởng và bậc I, IV, V, vi","Đọc một dòng tab ngắn, chỉ đúng dây và ngăn","Nối bốn mảnh: đọc tab, gọi tên nốt, đếm nhịp"]};
+function chiaKhoi(phut){
+var khoiDong=Math.min(5,Math.max(2,Math.round(phut*2/15)));
+var luyenNgon=Math.max(3,Math.round(phut*5/15));
+var vui=Math.max(2,Math.round(phut*2/15));
+var chinh=phut-khoiDong-luyenNgon-vui;
+if(chinh<3){chinh=3;luyenNgon=phut-khoiDong-vui-chinh;}
+return[khoiDong,luyenNgon,chinh,vui];}
+function taoLich(){
+var phut=parseInt(document.getElementById("phut").value,10);
+var buoi=parseInt(document.getElementById("buoi").value,10);
+var muc=document.getElementById("muctieu").value;
+var k=chiaKhoi(phut);
+var tuan40=Math.ceil(40/buoi);
+var html="<h3>Lịch của bạn: "+phut+" phút × "+buoi+" buổi/tuần = "+(phut*buoi)+" phút/tuần</h3>";
+html+="<p>Mốc khoảng 40 buổi của lộ trình 8 tuần rơi vào khoảng tuần thứ "+tuan40+" với lịch này.</p>";
+html+="<table><thead><tr><th>Khối</th><th>Phút</th><th>Việc làm</th></tr></thead><tbody>";
+html+="<tr><td>Khởi động tay</td><td>"+k[0]+"</td><td>Gảy dây buông, mẫu ngón dễ ở ngăn cao</td></tr>";
+html+="<tr><td>Luyện ngón</td><td>"+k[1]+"</td><td>Một mẫu ngón duy nhất, chậm và đều</td></tr>";
+html+="<tr><td>Việc chính</td><td>"+k[2]+"</td><td>Theo bảng từng buổi dưới đây</td></tr>";
+html+="<tr><td>Khối vui</td><td>"+k[3]+"</td><td>Đoạn nhạc mình thích</td></tr>";
+html+="</tbody></table>";
+html+="<table><thead><tr><th>Buổi</th><th>Việc chính của buổi</th></tr></thead><tbody>";
+for(var i=0;i<buoi;i++){html+="<tr><td>Buổi "+(i+1)+"</td><td>"+ViecChinh[muc][i]+"</td></tr>";}
+html+="</tbody></table>";
+html+="<p>Ghi lại mỗi buổi vào mẫu nhật ký tập 2 tuần: ngày, phút tập thật, việc đã tập và số lần chuyển sạch trong 1 phút.</p>";
+document.getElementById("ket-qua").innerHTML=html;}
+document.getElementById("tao-lich").addEventListener("click",taoLich);
+taoLich();
+})();
+</script>
+
+</main>
+<footer>
+<p><a href="/cong-cu/">Công cụ</a> · <a href="/gioi-thieu/">Giới thiệu</a> · <a href="/lien-he/">Liên hệ</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a> · <a href="/tac-gia/">Tác giả</a></p>
+</footer>
+</body>
+</html>

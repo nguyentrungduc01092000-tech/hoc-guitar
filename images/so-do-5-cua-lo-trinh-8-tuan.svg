@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img">
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 z" fill="#7f1d1d"/></marker></defs>
+<rect width="800" height="400" fill="#fffaf5"/>
+<text x="400" y="48" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="bold" fill="#7f1d1d">Năm cửa kiểm tra của lộ trình 8 tuần</text>
+<text x="400" y="82" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#555555">Qua cửa nào mới sang cửa sau — không chạy theo lịch tuần</text>
+<rect x="28" y="118" width="128" height="218" rx="12" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="92" cy="152" r="17" fill="#7f1d1d"/>
+<text x="92" y="159" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">1</text>
+<text x="92" y="200" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">Bấm sạch</text>
+<text x="92" y="229" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">Gảy từng dây,</text>
+<text x="92" y="249" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">không dây tịt</text>
+<path d="M159 227 h18" stroke="#7f1d1d" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="182" y="118" width="128" height="218" rx="12" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="246" cy="152" r="17" fill="#7f1d1d"/>
+<text x="246" y="159" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">2</text>
+<text x="246" y="200" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">Đổi hợp âm</text>
+<text x="246" y="229" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">Em–Am–C–G</text>
+<text x="246" y="249" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">không dừng lâu</text>
+<path d="M313 227 h18" stroke="#7f1d1d" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="336" y="118" width="128" height="218" rx="12" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="400" cy="152" r="17" fill="#7f1d1d"/>
+<text x="400" y="159" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">3</text>
+<text x="400" y="200" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">Giữ nhịp</text>
+<text x="400" y="229" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">Quạt đều theo</text>
+<text x="400" y="249" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">metronome chậm</text>
+<path d="M467 227 h18" stroke="#7f1d1d" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="490" y="118" width="128" height="218" rx="12" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="554" cy="152" r="17" fill="#7f1d1d"/>
+<text x="554" y="159" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">4</text>
+<text x="554" y="200" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">Trọn vòng</text>
+<text x="554" y="223" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">hợp âm</text>
+<text x="554" y="252" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">Chơi hết vòng</text>
+<text x="554" y="272" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">I–V–vi–IV</text>
+<path d="M621 227 h18" stroke="#7f1d1d" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="644" y="118" width="128" height="218" rx="12" fill="#ffffff" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="708" cy="152" r="17" fill="#7f1d1d"/>
+<text x="708" y="159" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffffff">5</text>
+<text x="708" y="200" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">Trọn một</text>
+<text x="708" y="223" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">đoạn</text>
+<text x="708" y="252" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">Đệm hết một</text>
+<text x="708" y="272" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#555555">đoạn bài hát</text>
+<text x="400" y="376" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#555555">jazzed.click — Tự học guitar cho người mới</text>
+</svg>
